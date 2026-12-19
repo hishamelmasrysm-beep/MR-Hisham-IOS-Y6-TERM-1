@@ -1,0 +1,17 @@
+{
+  "appId": "com.smartschool.primary6math",
+  "appName": "Smart Math P6",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "automatic",
+    "scrollEnabled": true,
+    "allowsLinkPreview": false,
+    "backgroundColor": "#0f172a",
+    "preferredContentMode": "mobile"
+  },
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  }
+}
